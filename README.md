@@ -3,7 +3,7 @@
 This project is a 3D simulation of a solar system built using **React Three Fiber**, a React renderer for **Three.js**.
 It demonstrates how to create interactive 3D scenes with reusable components, animations, and realistic lighting.
 
-![Solar System Screenshot](./screenshot.png) <!-- Add a screenshot if available -->
+![Solar System Screenshot](./screenshot.png)
 
 ## Features
 
@@ -25,7 +25,7 @@ It demonstrates how to create interactive 3D scenes with reusable components, an
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/suzeraind/solar_three.git
+   git clone https://github.com/x429d/solar_three.git
    ```
 2. Navigate to the project directory:
      ```bash 
